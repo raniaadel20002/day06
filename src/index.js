@@ -1,7 +1,9 @@
 // require the readline library
 // require the eventBus and store from the respective files
 require("./listeners"); // attach listeners
-
+const readline = require("readline");
+const bus = require("./eventBus");
+const store = require("./store");
 const rl = readline.createInterface({ input: process.stdin, output: process.stdout });
 
 function help() {
